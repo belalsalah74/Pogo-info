@@ -12,6 +12,7 @@
 - [Mega Pokémon](#mega-pokemon)
 - [Shadow Pokémon](#shadow-pokemon)
 - [Pokémon with Max-capable forms](#pokemon-with-max-capable-forms)
+- [Special alternate forms allowed in Max Battles](#special-alternate-forms-allowed-in-max-battles)
 - [Moves and investment notes](#moves-and-investment-notes)
 - [Accuracy and update notes](#accuracy-and-update-notes)
 
@@ -231,6 +232,29 @@ Some species can have both Dynamax and Gigantamax variants; these are distinct b
 ### Max roster tracking
 
 The earlier conversation included a broad roster checklist. Because Max releases continue, use the current official/event roster or a maintained Max checklist to verify exact species and forms before treating any pasted list as exhaustive.
+
+## Special alternate forms allowed in Max Battles
+
+These are important exceptions to the usual rule that a Pokémon must be a Dynamax or Gigantamax encounter to participate in Max Battles.
+
+| Pokémon | Required form | Max Battle move / role | Important distinction |
+|---|---|---|---|
+| Zacian | **Crowned Sword** | Behemoth Blade functions as its Max Attack | Cannot Dynamax or Gigantamax; this Crowned form can nevertheless join Max Battles. |
+| Zamazenta | **Crowned Shield** | Behemoth Bash functions as its Max Attack | Cannot Dynamax or Gigantamax; this Crowned form can nevertheless join Max Battles. |
+| Eternatus | **Regular Eternatus** | Dynamax Cannon functions as its Max Attack | A special Max Battle participant. Eternamax is a boss encounter form, not a permanently usable caught form. |
+
+### Form-change requirements
+
+- **Crowned Sword Zacian:** 1,000 Crowned Sword Energy, 30 Zacian Candy, and Iron Head. The move changes to Behemoth Blade. After the form change is first unlocked for that individual, later changes are free.
+- **Crowned Shield Zamazenta:** 1,000 Crowned Shield Energy, 30 Zamazenta Candy, and Iron Head. The move changes to Behemoth Bash. After the form change is first unlocked for that individual, later changes are free.
+- Their Max Battle eligibility is tied to the Crowned forms; ordinary Hero of Many Battles forms are not this exception.
+
+This section is specifically about non-Dynamax/Gigantamax Pokémon or forms that can participate in Max Battles. Do not confuse it with the ordinary Dynamax/Gigantamax species roster above. Verify current mechanics and event restrictions before investing.
+
+References:
+- [Official Pokémon GO announcement: Crowned Sword and Crowned Shield Energy](https://pokemongolive.com/post/crowned-sword-crowned-shield-zacian-zamazenta/)
+- [Pokémon GO Hub](https://pokemongohub.net/)
+- [Bulbapedia: Pokémon GO form differences](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_forms_in_Pok%C3%A9mon_GO)
 
 ## Moves and investment notes
 
